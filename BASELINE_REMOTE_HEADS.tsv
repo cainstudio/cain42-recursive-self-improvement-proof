@@ -1,0 +1,95 @@
+repo	commit	committed_utc	subject
+Cain-42	b112e728c9208180bc2ce457b2342716ce8347e6	2026-12-06T12:52:39Z	Fix remaining CI runner errors: /app/data perms, TALOS sudo, otel/numpy/pydantic deps, TLC flags, historical changelog pins
+cain-42-a75-059-browser-agent-control-review	f30f8ba077b22946f807d30f98b9497eeaae0621	2026-12-04T22:23:06Z	Add packaging baseline: license, security policy, CI, package checks
+cain-42-agi-rsi-portal	b35eecbf37b6a252b642dbb617def204ff54e803	2026-12-17T12:54:48Z	Link Project Genesis ∞ (RSI-SO-2 re-check, GENESIS-INF-1 plan, standalone verifier)
+cain42-cie-1-inheritance-study	9c325586505c6f3e0a73f303c389846ba9795660	2026-12-17T01:55:55Z	Correct the highest random-draw count in the limits (1.59 million, not 1.51)
+cain-42-corpus-manifest	c6d0881df28cf237d52b20d2e04f5903cec5b237	2026-12-04T22:22:07Z	Add packaging baseline: license, security policy, CI, package checks
+cain42-discop2-successor-qualification	d1f81f1cfae62d1ecc9f6236c142accd9b0d03be	2026-12-16T03:32:06Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain-42-e480-genesis	a9024579e5b02a7006144bc07c1fb72188ba3eda	2026-12-16T04:31:40Z	Add external verification note beside sealed reports
+cain42-evidence-ksr49-sample-efficiency	74c2c6472f6ca7e18f727f45febd7a875175c241	2026-12-16T05:59:50Z	Add checksum notes: record gaps in the older checksum lists
+cain-42-frontier-research-lines	77d4af806beb90cf7e87d33e1cdc08ae697c0dbc	2026-12-16T05:56:06Z	Add checksum notes: record gaps in the older checksum lists
+CAIN42-GENERATIONAL-RSI	7af08339534b8241092ea52da4f8ff35728747f2	2026-12-17T11:24:01Z	Register IMPROVER-1: axis B measured; stricter RSI rule; RESCORED label
+cain42-hda1-stream-v2-rsi-evidence	3e52611a629ababac2fe5e06bbf6cbf1ad06dc86	2026-12-16T03:32:07Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-improver-1-self-improvement-test	e3a298f2c0ca1c85c83fdb3740bd4047d5261433	2026-12-17T10:38:06Z	Disclose that checks were not counted in the comparison with one long run
+cain-42-inheritance-organisms	42a92be7e1b60fe7b82202f4577c689dc6f08a47	2026-12-16T05:56:18Z	Add checksum notes: record gaps in the older checksum lists
+cain-42-ksr20	8fdd34a47bdd2e98ed7d8aa55a730f9e80ee4ef8	2026-12-04T22:20:13Z	Add packaging baseline: license, security policy, CI, package checks
+cain-42-ksr81-omega-000002015	3376dd890a6b2056c9b1d4da5e953824e6e25aa8	2026-12-16T05:57:01Z	Add checksum notes: record gaps in the older checksum lists
+cain42-ksr83	f204827c3a6369c236e101dced41628fe3aa8c06	2026-12-06T15:19:07Z	Add FIRME AI IP notice (evidence only; no implementation license)
+cain42-ksr95	f4116fe82d0f8e801b4d574b198e194d3407c8c7	2026-12-16T03:35:33Z	Add external verification note (Amanda, Darla Brown); sealed files unchanged
+cain42-ksr96	d0a6bc609867581a460c5180c94d74388cb004dc	2026-12-16T04:23:30Z	Replace the zero-replication counter in reports with accurate verification wording
+cain-42-ksr-governed-memory-rsi	cd2502a5241a14919223ec34397f74d2847475ff	2026-12-16T05:56:26Z	Add checksum notes: record gaps in the older checksum lists
+cain-42-ksr-line	268af0095942639eb83ef2928a6909b18ff8d44e	2026-12-04T22:20:30Z	Add packaging baseline: license, security policy, CI, package checks
+cain-42-ksr-lineage-71-to-81r	c0e41b9ef2113e4631373d472f06df27fef83658	2026-12-15T12:19:12Z	Merge pull request #1 from cainstudio/correction-2026-12-15
+cain42-learning-on-the-job-devlog	d8086dd6b08b9b5d9368f081ca48a44be62412a8	2026-12-16T04:02:22Z	Name the external verification by Amanda and Darla Brown; drop the zero counter
+cain-42-level-e-line	f59eec8e5f6f362581cc36a0f162e8032b615bbc	2026-12-16T05:57:05Z	Add checksum notes: record gaps in the older checksum lists
+cain-42-memory-rsi-evidence	956149d90d9ce11b03258a175bc61dbdbed19738	2026-12-04T22:19:35Z	Add packaging baseline: license, security policy, CI, package checks
+cain42-mert3-dropped-ideas-devlog	5a2a4a28e494dae243e027406c82e6c90b4cc9a8	2026-12-16T04:48:20Z	MERT-3 development log: two dropped recursive loops
+cain-42-meta-evolution-2026-12-12	0c8f275c2b2c9fe84f4f65a9e4fd06fab2c9bdd3	2026-12-16T04:23:35Z	Replace the zero-replication counter in reports with accurate verification wording
+cain42-meta-evolution-rsi-so2-so3	1d1c1d45e9fe3848b44f8f284c3e6cc7405d3aed	2026-12-16T04:23:37Z	Replace the zero-replication counter in reports with accurate verification wording
+cain-42-meta-research-labs	7a7d300c1c4a755f43abd818833caccd3ac8c462	2026-12-16T03:33:06Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-negative-lineage	7c7631f68eeb38c4b285765d49776504b3baa223	2026-12-05T04:19:03Z	KSR evidence: cain42-negative-lineage
+cain-42-omega-seal	c79726eb63d668c5816124f5018b5a881bf3de1b	2026-12-04T22:19:20Z	Add packaging baseline: license, security policy, CI, package checks
+cain-42-omega-seal-and-pbft-anchoring	92f69783ea4819e2c80cda1e239a20da8b40aef0	2026-12-16T05:57:14Z	Add checksum notes: record gaps in the older checksum lists
+cain-42-omega-seal-evidence	1d2168c1112f6fae20f900d6119b6040eaf06332	2026-12-04T22:19:19Z	Add packaging baseline: license, security policy, CI, package checks
+CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS	f2ddf7d745e1fb967f3965aac00d2da1ba087f02	2026-12-17T05:01:25Z	Source check of V13, stage 2b and the learning-cost finding, with rules for new generations
+cain42-onjob-1-learning-study	41aee07f6873789cd6ab8fbb39165c4961b9e423	2026-12-16T05:58:30Z	Say what the quick check can miss; results unchanged
+CAIN-42-PROJECT-GENESIS-INFINITY	eaee3b6f55783573386fc0f22a8e76c9fe3b940c	2026-12-17T13:45:24Z	Project Genesis V3/V4: frontier review, execution map, C++ swap (null/blocker), evaluator-fidelity experiment (complete), and break-even/inventor/no-regression protocols. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL
+cain42-project-genesis-omega	0257e88f355c54a16d5207c99f41ae1fc6828e84	2026-12-17T10:26:51Z	Publish the independent IMPROVER-1 scores, hidden seed and result: level 5 met, level 6 not
+cain42-public-disclosure	27b70deaafe3f6a2e46da19833497b0d38b1e7c8	2026-12-16T04:02:29Z	Name the external verification by Amanda and Darla Brown; drop the zero counter
+cain42-rsi	064e823f486b60e98d5b30a50b211a2fbbb56718	2026-12-15T12:19:17Z	Merge pull request #1 from cainstudio/correction-2026-12-15
+cain42-rsi-bench-lineage1-2026-12-14	f8f07f1cc70e8b79ad13d437c9bfb392b80db794	2026-12-16T03:32:14Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-datasets	36a63469a2dfcff898c5d9cc0042d0d112a5f5a2	2026-12-06T15:19:17Z	Add FIRME AI IP notice (evidence only; no implementation license)
+cain-42-rsi-discovery-line	b273ecf3d041555e8eea76bf42ef0397d17a6448	2026-12-16T03:32:49Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain-42-rsi-evidence	9b156e3797808fb57edc341e936db73ed9596ed6	2026-12-11T15:23:14Z	seal-gated sync 2026-12-11T15:23Z
+cain42-rsi-evidence	0932b39fa6fa290a5eb6be5e1d3d85cf71e8382e	2026-12-16T03:35:17Z	Credit external verification by Amanda and Darla Brown; drop the zero counter
+cain-42-rsi-governed-memory-docket	8d0b5fc109c3a1f8801689b974f3060231f5aad8	2026-12-16T04:23:43Z	Replace the zero-replication counter in reports with accurate verification wording
+cain42-rsi-ho10-v9-continuous-ood-rsi	40a2842b1545d4dc8ac8aec59728f3497b85f756	2026-12-16T03:32:23Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-ho7-predictive-meta-v6	7627ffc1c75adf9e31383f44e1f3f7e4619c09ce	2026-12-16T03:32:29Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-ho8-v7-multimodal-rsi	23257ec9858885e70744cc3a785519143540f5a3	2026-12-16T03:32:24Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-ho9-v8-compositional-rsi	2171751081db03b082c0b42ef77b0f98aa32ad26	2026-12-16T03:32:23Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-lineage	d5e0776517b0d2ab8e10edecf6a532d6b39856a3	2026-12-06T16:07:36Z	KSR-90 lineage
+cain42-rsi-lineage1-2026-12-14	5248a8b113bd7df0492e01ffa802e80e8034af22	2026-12-16T06:00:05Z	Add checksum notes: record gaps in the older checksum lists
+cain42-rsi-lineage1-stage2b-2026-12-14	f8a489eb4f759dca6f5175414a27585fe793391d	2026-12-16T03:32:13Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-lineage2-2026-12-15	ce1511fa86cc6875f9497d6d3646a2231f4e8527	2026-12-16T06:00:09Z	Add checksum notes: record gaps in the older checksum lists
+cain42-rsi-lineage3-2026-12-15	6213cff5e109541dc07e4aa8d1f744d9e31611b3	2026-12-16T06:00:13Z	Add checksum notes: record gaps in the older checksum lists
+cain-42-rsi-lineage-tests	c76debfa02394d4db481bd01d613b8b68a7e992c	2026-12-16T03:32:33Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-papers	496201a3487ff5712f0d3be9bbdf14fa5005ecd4	2026-12-16T06:00:17Z	Add checksum notes: record gaps in the older checksum lists
+cain42-rsi-post-lineage3-forensics-2026-12-15	1bd86b59a04626972c2f357df643c47294839892	2026-12-16T04:35:33Z	Add external verification note beside sealed reports
+cain42-rsi-resid6-2026-12-14	964ce12a4233aa18962a4a72b0bdf8e8558d42b9	2026-12-16T03:32:17Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-rsi-resid7-2026-12-14	fbec0770cc85a358fb94ded0a7da95d3cf7bbb9c	2026-12-16T03:32:15Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain-42-rsi-scientist-toolbox	e412671dc7c9de37051dc68ef4301796fe4dbb68	2026-12-16T04:24:06Z	Replace the zero-replication counter in reports with accurate verification wording
+cain-42-sia-discovery-science	6c92557c0bca324c28a7b8dd663d75e912712676	2026-12-16T04:33:34Z	Add external verification note beside sealed reports
+cain-42-study-e150-recursive-research	18af8364b8c4222dc584748eec69b630ef81a0d4	2026-12-07T21:58:50Z	Evidence kit 2.1.0: check seal signatures, sealed roots and content ledger; skipped verifiers no longer pass
+cain-42-study-e239-model-policies	24084177b024883794cb46a242d830360b8bba56	2026-12-07T22:04:04Z	Evidence kit 2.1.0: check seal signatures, sealed roots and content ledger; skipped verifiers no longer pass
+cain-42-study-e246-recursive-policy	e775d5a4344ee5a36b9f4b434f2fa0c69d99e25e	2026-12-07T22:04:25Z	Evidence kit 2.1.0: check seal signatures, sealed roots and content ledger; skipped verifiers no longer pass
+cain-42-study-e247-code-policies	bf48f35a6b0b6b0b38a3080c64895415bc536858	2026-12-07T22:04:40Z	Evidence kit 2.1.0: check seal signatures, sealed roots and content ledger; skipped verifiers no longer pass
+cain-42-study-e249-graph-policies	46eb891a88726df2f464ca2bca9ec30a1f4eefcc	2026-12-07T22:04:55Z	Evidence kit 2.1.0: check seal signatures, sealed roots and content ledger; skipped verifiers no longer pass
+cain-42-study-ksr12-recursive-discovery-compounding	7d63ac1e0f20d412efd4960de8ae7d0e102d8057	2026-12-16T04:33:47Z	Add external verification note beside sealed reports
+cain-42-study-ksr20	e381a0bc2380aef2d61b33650e20253bd8680433	2026-12-16T04:33:59Z	Add external verification note beside sealed reports
+cain-42-study-ksr21-supreme-meta-improver	15765b86354ca337a61fbc7eae9183dee2a35423	2026-12-16T04:34:01Z	Add external verification note beside sealed reports
+cain-42-study-ksr34	7b9d7ff423017061e7708ac510f4ba9cb8963fe5	2026-12-07T21:57:21Z	Evidence kit 2.1.0: check seal signatures, sealed roots and content ledger; skipped verifiers no longer pass
+cain-42-study-meta	03fa9ee704d5481a1eab3db8c507394a61746c37	2026-12-16T04:34:20Z	Add external verification note beside sealed reports
+cain-42-study-oel1	226f1d13fd15a0a1f6975f8a74779a0b87bb5720	2026-12-16T04:34:23Z	Add external verification note beside sealed reports
+cain-42-study-oel1r	07f2971b1a12cb142973b54740c62ed921cc69c4	2026-12-07T22:29:04Z	Evidence kit 2.1.0: check seal signatures, sealed roots and content ledger; skipped verifiers no longer pass
+cain-42-study-prs	75298fdaccda53b5083e8a37cb46d4d625c8dbd9	2026-12-16T04:34:25Z	Add external verification note beside sealed reports
+CAIN-42-Superorganism	67565ce811cc5ba1eb88e3dd1fa5b3b37f53754e	2026-12-17T04:59:05Z	Point readers to the current overview; nothing else changed
+cain-42-superorganism-live	1dfeab97594920633021965787d230362226000d	2026-12-16T04:24:14Z	Replace the zero-replication counter in reports with accurate verification wording
+cain-42-superorganism-loop-evidence	41d32224767be5352fa85d987b8327f68783d049	2026-12-16T03:34:11Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-superorganism-v4-compounding-rsi	74c058c73d6ff799576b9949277842f65f5e5b10	2026-12-16T03:32:29Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-superorganism-v5-supreme-rsi	28b9ed0cb557d3ae9df801a1ba21b6efc0565663	2026-12-16T03:32:29Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-superorganism-v6-maximum-evolution-2026-12-15	259ed6cefbc155aa238e8c7b0892c24edb801553	2026-12-16T04:35:35Z	Add external verification note beside sealed reports
+cain42-superorganism-v6-v7-audit-2026-12-15	807090b16aab5f5e895c89aa35732f6a24e792c3	2026-12-16T03:32:02Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain42-superorganism-v7-recursive-evolution	54e996dd95f344f3448f94c522e35de928b97ece	2026-12-16T04:35:37Z	Add external verification note beside sealed reports
+cain42-superorganism-v8-autonomous-scientific-evolution	010d34783de6b84d548a19c3a4840571610885bd	2026-12-16T03:31:56Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain-42-tool-content-provenance	6e57e94a3bd3721d3571c81cf373b3761dd533ce	2026-12-04T22:15:38Z	Add packaging baseline: license, security policy, CI, package checks
+cain-42-trust-fabric-evidence	fce3201fdedc954db5228bebe0bd2c9c72597c78	2026-12-16T05:59:01Z	Add checksum notes: record gaps in the older checksum lists
+cain-42-verifier-kits	4b5c087ff8c18cda9cb04f14a35caf548eb86045	2026-12-16T05:59:13Z	Add checksum notes: record gaps in the older checksum lists
+cain43-genesis	65ea9f847a3c8c1c44cb8d26055665e760dcd985	2026-12-16T06:00:28Z	Add checksum notes: record gaps in the older checksum lists
+cain43-ksr113-124	596a4ff2bf234d1abc8713631a8e2c39ffb0d9ed	2026-12-16T06:00:32Z	Add checksum notes: record gaps in the older checksum lists
+cain-ksr	eadc22f9d74d879990857b6ae83d78aeef38cee5	2026-12-16T03:34:54Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
+cain-ksr12-recursive-compounding	0cafa92186e77d8e43a77da55b7cf90cabb36716	2026-12-16T04:34:45Z	Add external verification note beside sealed reports
+cain-ksr20-governed-rsi	dd5761a5ddc735e7b791cfa8477382bf51ce3fe6	2026-12-16T04:34:57Z	Add external verification note beside sealed reports
+cain-ksr21-meta-improver	8a99e2c55d193b815cb70a79608eea753a91b8e9	2026-12-16T04:34:59Z	Add external verification note beside sealed reports
+cain-ksr7-recursive-ascent	49701eab3f743aedb6c822c3a372ffb15e0b599a	2026-12-16T05:59:28Z	Add checksum notes: record gaps in the older checksum lists
+cain-prs-pure-rsi	e1a8049d16d728ca59b7a240e113287eeb2b460a	2026-12-16T04:35:21Z	Add external verification note beside sealed reports
+cain-service-omegarouter	a523fce8e604f948b43b4c7972e3449e1001c96c	2026-12-16T03:34:40Z	README: credit external verification of CAIN-42 (Amanda, Darla Brown); drop the zero counter
