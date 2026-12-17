@@ -15,7 +15,7 @@ This repository tests whether CAIN-42 can change its own improvement machinery s
 | [Evaluator independence](EVALUATOR_INDEPENDENCE.md) + [verifier](verifier/) | done |
 | IMPROVER-2 (self-directed edits to the improver, C++ substrate; own repository, linked by commit when its plan is public) | **planned, no result** |
 | SELFMOD-1 (the improver rewrites its own executable search strategy; sealed held-out set committed in [Genesis ∞](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) `d2dbc78`) | **planned, no result** |
-| GENESIS-INF-1 (learned search order) | running in Genesis ∞. It is a reordering of a fixed search space, so under this ladder it can never count above Level 0 |
+| GENESIS-INF-1 (learned search order) | **done: all gates FAIL** ([results](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/blob/c347053b46a3e3484c6eb9a745407fa8a7bf46f5/inf1/RESULTS.md), Genesis ∞ `c347053`). It is a reordering of a fixed search space, so under this ladder it could never count above Level 0, and it missed Level 0's size mark |
 
 **Current standing on the ladder: Level 0 met in constructed worlds. Levels 1–5 not met.**
 
