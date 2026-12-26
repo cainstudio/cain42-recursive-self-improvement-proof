@@ -58,6 +58,12 @@ def twoway(diff, seeds, tasks, rng):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("root"); ap.add_argument("--json"); a = ap.parse_args()
     R = a.root; I = os.path.join(R, "inf1"); RES = os.path.join(I, "results")
+    if not os.path.isdir(RES):
+        msg = {"result":"NOT_APPLICABLE","reason":"inf1/results not found in provided root (private engine results not included in this clone)","root":R}
+        print(json.dumps(msg, indent=2))
+        if a.json:
+            json.dump(msg, open(a.json,"w"), indent=2)
+        sys.exit(2)
 
     # ---------------- integrity
     rec("INTEGRITY", "heldout_tasks.py hash", sha(os.path.join(I, "heldout_tasks.py")) == HELDOUT_SHA)
